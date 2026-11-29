@@ -1,5 +1,12 @@
 # Jurnal de modificări — Numerologie
 
+## 2.1.4 — 2026-11-29
+
+- Antetul din introducere (caseta „Despre ce este (și ce nu este) acest curs”) are acum structura „Ce este / Ce nu este / Ce spun dovezile” + nivelul de dovezi (0 — tradiție / valoare culturală, ca în catalogul hubului), în 8 limbi. Afirmațiile vechi se păstrează; s-a adăugat paragraful despre dovezi: lipsa dovezilor științifice, lipsa unei convenții unice de calcul, efectul Barnum (Forer, 1949).
+- Test nou `tests/antet.test.mjs` (8 limbi, titluri, nivel, fără rețea). Calculele nu s-au schimbat.
+
+Nu implementat / de reținut: textele noi în fr/it/es/pt/de/hu sunt traduceri asistate de AI, neverificate de vorbitori nativi; modul „Efectul Barnum” s-a adăugat în HoroScop, nu aici.
+
 ## 2.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
