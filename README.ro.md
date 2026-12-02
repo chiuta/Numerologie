@@ -62,7 +62,7 @@ O notă scurtă în introducere (8 limbi) explică diferența și trimite la apl
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Istoric / Changelog
 
@@ -112,4 +112,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Un curs offline într-un singur fișier, în limba română, despre numerologie (tradițiile pitagoreică, caldeeană, cabalistică), cu un calculator local pentru calea vieții, anul personal și numerele numelui (expresie, impuls sufletesc, personalitate), care tratează numerele-maestru și diacriticele românești. Fără stocare, fără cereri externe, fără telemetrie. Prezentată ca tradiție și divertisment, fără validare științifică; nu înlocuiește sfatul profesional. Licență: MIT (vezi fișierul LICENSE).
+Un curs offline într-un singur fișier, în limba română, despre numerologie (tradițiile pitagoreică, caldeeană, cabalistică), cu un calculator local pentru calea vieții, anul personal și numerele numelui (expresie, impuls sufletesc, personalitate), care tratează numerele-maestru și diacriticele românești. Fără stocare, fără cereri externe, fără telemetrie. Prezentată ca tradiție și divertisment, fără validare științifică; nu înlocuiește sfatul profesional. Licență: Apache-2.0 (vezi fișierul LICENSE).

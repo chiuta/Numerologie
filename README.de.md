@@ -58,7 +58,7 @@ Lade `index.html` herunter und öffne die Datei im Browser; sie funktioniert ohn
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Verlauf / Changelog
 
@@ -100,4 +100,4 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Ein Offline-Kurs in einer einzigen Datei, auf Rumänisch, über Numerologie (pythagoreische, chaldäische, kabbalistische Traditionen) mit einem lokalen Rechner für Lebensweg, Persönliches Jahr und Namenszahlen (Ausdruck, Herzenswunsch, Persönlichkeit), der Meisterzahlen und rumänische Diakritika berücksichtigt. Keine Speicherung, keine externen Anfragen, keine Telemetrie. Dargestellt als Tradition und Unterhaltung ohne wissenschaftliche Bestätigung; ersetzt keine fachliche Beratung. Lizenz: MIT (siehe Datei LICENSE).
+Ein Offline-Kurs in einer einzigen Datei, auf Rumänisch, über Numerologie (pythagoreische, chaldäische, kabbalistische Traditionen) mit einem lokalen Rechner für Lebensweg, Persönliches Jahr und Namenszahlen (Ausdruck, Herzenswunsch, Persönlichkeit), der Meisterzahlen und rumänische Diakritika berücksichtigt. Keine Speicherung, keine externen Anfragen, keine Telemetrie. Dargestellt als Tradition und Unterhaltung ohne wissenschaftliche Bestätigung; ersetzt keine fachliche Beratung. Lizenz: Apache-2.0 (siehe Datei LICENSE).

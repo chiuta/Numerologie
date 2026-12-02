@@ -58,7 +58,7 @@ Descarga `index.html` y ábrelo en el navegador; funciona sin internet.
 
 ## Licencia
 
-MIT — consulta el archivo LICENSE.
+Apache-2.0 — consulta el archivo LICENSE.
 
 ## Historial / Changelog
 
@@ -100,4 +100,4 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-Un curso de un solo archivo, sin conexión, en rumano, sobre numerología (tradiciones pitagórica, caldea, cabalística) con una calculadora local para el camino de vida, el año personal y los números del nombre (expresión, deseo interior, personalidad), que gestiona los números maestros y los signos diacríticos rumanos. Sin almacenamiento, sin solicitudes externas, sin telemetría. Presentado como tradición y entretenimiento sin validación científica; no sustituye el asesoramiento profesional. Licencia: MIT (consulta el archivo LICENSE).
+Un curso de un solo archivo, sin conexión, en rumano, sobre numerología (tradiciones pitagórica, caldea, cabalística) con una calculadora local para el camino de vida, el año personal y los números del nombre (expresión, deseo interior, personalidad), que gestiona los números maestros y los signos diacríticos rumanos. Sin almacenamiento, sin solicitudes externas, sin telemetría. Presentado como tradición y entretenimiento sin validación científica; no sustituye el asesoramiento profesional. Licencia: Apache-2.0 (consulta el archivo LICENSE).

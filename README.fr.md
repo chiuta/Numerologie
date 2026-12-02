@@ -58,7 +58,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur ; il fonctionne sans 
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Historique / Changelog
 
@@ -100,4 +100,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Un cours monofichier, hors ligne, en roumain, sur la numérologie (traditions pythagoricienne, chaldéenne, kabbalistique) avec un calculateur local pour le chemin de vie, l'année personnelle et les nombres du nom (expression, élan spirituel, personnalité), gérant les nombres maîtres et les diacritiques roumains. Aucun stockage, aucune requête externe, aucune télémétrie. Présenté comme tradition et divertissement sans validation scientifique ; ne remplace pas un conseil professionnel. Licence : MIT (voir le fichier LICENSE).
+Un cours monofichier, hors ligne, en roumain, sur la numérologie (traditions pythagoricienne, chaldéenne, kabbalistique) avec un calculateur local pour le chemin de vie, l'année personnelle et les nombres du nom (expression, élan spirituel, personnalité), gérant les nombres maîtres et les diacritiques roumains. Aucun stockage, aucune requête externe, aucune télémétrie. Présenté comme tradition et divertissement sans validation scientifique ; ne remplace pas un conseil professionnel. Licence : Apache-2.0 (voir le fichier LICENSE).

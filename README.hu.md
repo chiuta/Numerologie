@@ -58,7 +58,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben; internet nél
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Előzmények / Changelog
 
@@ -100,4 +100,4 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Egyetlen fájlból álló, offline, román nyelvű tanfolyam a numerológiáról (pitagoreus, káldeai, kabbalisztikus hagyományok) helyi számológéppel az életúthoz, a személyes évhez és a névszámokhoz (kifejezés, belső vágy, személyiség), amely kezeli a mesterszámokat és a román ékezetes betűket. Nincs tárolás, nincsenek külső kérések, nincs telemetria. Hagyományként és szórakozásként jelenik meg, tudományos igazolás nélkül; nem helyettesíti a szakmai tanácsadást. Licenc: MIT (lásd a LICENSE fájlt).
+Egyetlen fájlból álló, offline, román nyelvű tanfolyam a numerológiáról (pitagoreus, káldeai, kabbalisztikus hagyományok) helyi számológéppel az életúthoz, a személyes évhez és a névszámokhoz (kifejezés, belső vágy, személyiség), amely kezeli a mesterszámokat és a román ékezetes betűket. Nincs tárolás, nincsenek külső kérések, nincs telemetria. Hagyományként és szórakozásként jelenik meg, tudományos igazolás nélkül; nem helyettesíti a szakmai tanácsadást. Licenc: Apache-2.0 (lásd a LICENSE fájlt).
