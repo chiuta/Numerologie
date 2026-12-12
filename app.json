@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "numerologie",
   "name": "Numerologie — curs interactiv",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
-  "description": "Curs interactiv despre numerologie: istoric, calculul numărului Drumului Vieții și al numerologiei numelui, patru niveluri de curs, exerciții practice, diagrama procesului de reducere, sistemele pitagoreic, caldeean și kabbalistic comparate, glosar, jurnal și autoevaluare. Aplicație offline, fără frontiere.",
+  "version": "2.1.5",
+  "updated": "2026-12-13",
+  "description": "Curs interactiv de numerologie: Drumul Vieții, numerologia numelui, sistemele pitagoreic, caldeean și kabbalistic, exerciții, glosar și jurnal. Offline.",
   "egress": [],
   "permissions": [
     "navigator.share",
@@ -16,8 +16,8 @@
   "storageKeys": [
     "numerologie-lang"
   ],
-  "sizeBytes": 831540,
-  "sha256": "09ce0fdc159fbcd9430c1148d78d4de3772f0bf070c006b5918062ddd1e9c095",
+  "sizeBytes": 832505,
+  "sha256": "c8e54d3b6cbb9ea36f13c2c76a8833e35633d405e9e15b9388bbaf088d095665",
   "csp": {
     "present": true,
     "directives": {
