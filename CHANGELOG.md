@@ -1,5 +1,9 @@
 # Jurnal de modificări — Numerologie
 
+## Nelansat
+
+- Jurnal: buton nou «Încarcă (.txt)» — reia un jurnal descărcat anterior (adăugat la final; refuză fișiere peste 1 MB sau goale); 8 limbi; test `tests/journal-load.test.mjs`.
+
 ## 2.1.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii adusă la 110–160 de caractere unde era cazul.
