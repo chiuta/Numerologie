@@ -16,8 +16,8 @@
   "storageKeys": [
     "numerologie-lang"
   ],
-  "sizeBytes": 862096,
-  "sha256": "01c00350ea23cc86bccfebf24017f9679c5d633f2d29a2a7f82d7124c5b91e50",
+  "sizeBytes": 863711,
+  "sha256": "d6dd52ea9afd0f9b797ae63616d41e357e4b68c964fa1f137296b21ae9ae00ab",
   "csp": {
     "present": true,
     "directives": {
