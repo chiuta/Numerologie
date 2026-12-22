@@ -16,13 +16,13 @@
   "storageKeys": [
     "numerologie-lang"
   ],
-  "sizeBytes": 863711,
-  "sha256": "d6dd52ea9afd0f9b797ae63616d41e357e4b68c964fa1f137296b21ae9ae00ab",
+  "sizeBytes": 866149,
+  "sha256": "734111fe54b806321eba5dece40227ced29570a49608f0fe7ddc9d69654c62bc",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "'none'",
