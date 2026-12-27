@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "numerologie",
   "name": "Numerologie — curs interactiv",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "updated": "2026-12-27",
   "description": "Curs interactiv de numerologie: Drumul Vieții, numerologia numelui, sistemele pitagoreic, caldeean și kabbalistic, exerciții, glosar și jurnal. Offline.",
   "egress": [],
@@ -16,8 +16,8 @@
   "storageKeys": [
     "numerologie-lang"
   ],
-  "sizeBytes": 873902,
-  "sha256": "b05d49d07db35e041f3a298ac604db0884cf80d13925ad813a9dae013827ab72",
+  "sizeBytes": 879065,
+  "sha256": "26b58e31c2e9f5b9a3090e52c02cd413aa604317a75cb1b3a1fd9ae1ceedc0c3",
   "csp": {
     "present": true,
     "directives": {
@@ -75,7 +75,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
